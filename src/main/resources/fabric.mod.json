@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "suzuran-chain-root",
+  "version": "${version}",
+  "name": "Suzuran Chain Root",
+  "description": "Minecraft Agent Mod - Bridge between Minecraft and AI Agent",
+  "authors": ["suzuran"],
+  "contact": {
+    "homepage": "https://github.com/suzuran/suzuran-chain",
+    "sources": "https://github.com/suzuran/suzuran-chain-root"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.suzuran.chain.SuzuranChainMod"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}
